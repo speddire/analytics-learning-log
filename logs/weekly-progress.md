@@ -113,3 +113,8 @@
 - Added notes, SQL/Python/dashboard improvement ideas.
 - Next: improve README, add screenshots, or document KPIs.
 
+## 2026-12-15
+- Reviewed one analytics/business/data topic.
+- Added notes, SQL/Python/dashboard improvement ideas.
+- Next: improve README, add screenshots, or document KPIs.
+
